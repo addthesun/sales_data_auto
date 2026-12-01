@@ -1,0 +1,27 @@
+#!/bin/bash
+
+cd /Users/pcr/downloads/repos/
+
+echo "Starting pipeline..."
+
+python3 /Users/pcr/downloads/repos/API/invoices.py
+echo "Invoices complete. Starting item sales..."
+
+python3 /Users/pcr/downloads/repos/API/item_sales.py
+echo "Item sales complete. Starting modifiers..."
+
+python3 /Users/pcr/downloads/repos/API/modifiers.py
+echo "Modifiers complete. Starting online orders..."
+
+python3 /Users/pcr/downloads/repos/API/online.py
+echo "Online orders complete. Starting SQL queries..."
+
+python3 /Users/pcr/downloads/repos/API/sql.py
+echo "SQL queries complete. Starting Google Sheets upload..."
+
+python3 /Users/pcr/downloads/repos/API/sheets.py
+python3 /Users/pcr/downloads/repos/API/fw_sheet.py
+python3 /Users/pcr/downloads/repos/API/pw_sheet.py
+echo "Google Sheets upload complete. Pipeline finished."
+echo "Pipeline finished at: $(date '+%Y-%m-%d %H:%M:%S')"
+

@@ -1,0 +1,22 @@
+# API credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*.pem
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Mac
+.DS_Store
+pars-*.json
